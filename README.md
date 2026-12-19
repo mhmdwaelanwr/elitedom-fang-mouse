@@ -2,7 +2,9 @@
 
 A wired gaming mouse concept, revision A01. The mechanical assembly drives an original 22-second vertical product film. The mouse opens into 20 independently animated groups, then closes around the controller board.
 
-![Exploded view, drawing and assembled view from the film](docs/film.jpg)
+[Watch or download the 1080p film](deliverables/ELITEDOM-FANG-V1.mp4) · [Cover image](deliverables/FANG-V1-Cover.jpg)
+
+![Drawing, exploded view and assembled mouse from the film](docs/film.jpg)
 
 ## Open the design
 
