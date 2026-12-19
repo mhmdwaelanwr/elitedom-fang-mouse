@@ -1,0 +1,10 @@
+.codex/
+generated_images/
+deliverables/
+build/
+__pycache__/
+*.pyc
+*.blend1
+*.tmp
+*.local
+.env
